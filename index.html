@@ -30,6 +30,25 @@
     .msg { margin-top: 14px; font-size: 14px; text-align: center; font-weight: 600; }
     .ok { color: #15803d; }
     .err { color: #b91c1c; }
+
+    /* চোখে পড়ার মতো ক্রেডিট ব্যাজ */
+    .credit {
+      margin-top: 18px;
+      padding-top: 14px;
+      border-top: 1px dashed #cbd5e1;
+      text-align: center;
+    }
+    .credit-badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+      color: #0f172a;
+      background: linear-gradient(90deg, #facc15, #fde047);
+      box-shadow: 0 4px 14px rgba(250, 204, 21, 0.35);
+    }
   </style>
 </head>
 <body>
@@ -49,6 +68,10 @@
       <button id="btn" type="submit">সাবমিট করুন</button>
       <div id="msg" class="msg"></div>
     </form>
+
+    <div class="credit">
+      <span class="credit-badge">Developer by Ahan Islam</span>
+    </div>
   </div>
 
   <script>
